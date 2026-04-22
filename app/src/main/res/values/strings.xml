@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personal Finance Manager</string>
+    <string name="salary">Salary</string>
+    <string name="rent">Rent</string>
+    <string name="food">Food</string>
+    <string name="calculate">Calculate</string>
+    <string name="back">Back</string>
+</resources>
